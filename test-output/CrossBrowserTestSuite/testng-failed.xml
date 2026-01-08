@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="2" parallel="tests" name="Failed suite [CrossBrowserTestSuite]" guice-stage="DEVELOPMENT">
+  <test thread-count="2" parallel="tests" name="FirefoxTests(failed)">
+    <parameter name="browser" value="firefox"/>
+    <classes>
+      <class name="loginmodule.CrossBrowserLogin">
+        <methods>
+          <include name="tearDown"/>
+          <include name="setup"/>
+          <include name="testLogin"/>
+        </methods>
+      </class> <!-- loginmodule.CrossBrowserLogin -->
+    </classes>
+  </test> <!-- FirefoxTests(failed) -->
+</suite> <!-- Failed suite [CrossBrowserTestSuite] -->

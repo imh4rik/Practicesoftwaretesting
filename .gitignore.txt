@@ -1,0 +1,13 @@
+# Selenium/Java Ignores
+drivers/
+*.exe
+*.log
+test-output/
+target/
+.idea/
+.settings/
+.classpath
+.project
+bin/
+build/
+Screenshots/

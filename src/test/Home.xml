@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite parallel="false" name="Suite">
+  <test name="Test">
+    <classes>
+      <class name="Homepage.Baseclass_Home"/>
+       <class name="Homepage.TestAddToCart"/>
+        <class name="Homepage.TestBrokenLinks"/>
+         <class name="Homepage.TestDuplicateProducts"/>
+          <class name="Homepage.TestEmptySearch"/>
+          <class name="Homepage.TestErrorHandling"/>
+           <class name="Homepage.TestGuestAddToCart"/>
+            <class name="Homepage.TestHomepageLoad"/>
+             <class name="Homepage.TestHomepageRedirects"/>
+             <class name="Homepage.TestInvalidSearch"/>
+                 <class name="Homepage.NavigationLinks"/>
+                     <class name="Homepage.PageLoadSpeed"/>
+                         <class name="Homepage.TestPriceConsistency"/>
+                             <class name="Homepage.TestScrollToFeatured"/>
+                                 <class name="Homepage.TestSearchBarPresence"/>
+                                     <class name="Homepage.TestSearchFunctionality"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
